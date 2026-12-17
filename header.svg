@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="t">
+<title id="t">Orrery — Where do searchers lose the thread?</title>
+<defs>
+ <radialGradient id="glow"><stop stop-color="#63cfff" stop-opacity=".15"/><stop offset="1" stop-color="#63cfff" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#8da9ce" opacity=".26"/></pattern>
+</defs>
+<rect width="1120" height="300" rx="18" fill="#0c1420"/>
+<circle cx="900" cy="150" r="300" fill="url(#glow)"/>
+<path d="M625 0H1120V300H625Z" fill="url(#grid)"/>
+<g font-family="monospace" font-size="15" font-weight="bold" fill="#63cfff" letter-spacing="2">
+<text x="52" y="58">HD / 02    ·    SEARCH INTELLIGENCE</text>
+</g>
+<g font-family="Arial, sans-serif">
+<text x="48" y="147" fill="#f4f8ff" font-weight="bold" font-size="68">Orrery</text>
+<text x="52" y="197" fill="#c3d0e1" font-size="26">Where do searchers lose the thread?</text>
+</g>
+<g fill="#63cfff"><rect x="52" y="246" width="44" height="4"/><rect x="102" y="246" width="12" height="4" opacity=".65"/><rect x="120" y="246" width="6" height="4" opacity=".4"/></g>
+<g stroke="#63cfff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="875" cy="150" rx="64" ry="32" transform="rotate(-23 875 150)" opacity=".65"/><circle cx="934" cy="125" r="6" fill="#fff" /><ellipse cx="875" cy="150" rx="109" ry="51" transform="rotate(-23 875 150)" opacity=".65"/><circle cx="799" cy="211" r="7" fill="#63cfff" /><ellipse cx="875" cy="150" rx="154" ry="70" transform="rotate(-23 875 150)" opacity=".65"/><circle cx="793" cy="115" r="8" fill="#fff" /><ellipse cx="875" cy="150" rx="199" ry="89" transform="rotate(-23 875 150)" opacity=".65"/><circle cx="995" cy="38" r="9" fill="#63cfff" /><circle cx="875" cy="150" r="20" fill="#63cfff" /><circle cx="875" cy="150" r="30" fill="none" opacity=".4"/></g></svg>
